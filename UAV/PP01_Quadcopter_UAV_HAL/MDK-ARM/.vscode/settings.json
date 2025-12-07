@@ -1,0 +1,23 @@
+{
+    "files.associations": {
+        "com_debug.h": "c",
+        "freertos_task.h": "c",
+        "inf_power.h": "c",
+        "inf_motor.h": "c",
+        "tim.h": "c",
+        "com.types.h": "c",
+        "com_types.h": "c",
+        "inf_led.h": "c",
+        "gpio.h": "c",
+        "inf_si24r1.h": "c",
+        "app_comm_rx_data.h": "c",
+        "app_flight.h": "c",
+        "inf_mpu6050.h": "c",
+        "com_fliter.h": "c",
+        "com_imu.h": "c",
+        "com_pid.h": "c",
+        "inf_fix_height.h": "c",
+        "vl53l1x_api.h": "c",
+        "vl53l1_platform.h": "c"
+    }
+}

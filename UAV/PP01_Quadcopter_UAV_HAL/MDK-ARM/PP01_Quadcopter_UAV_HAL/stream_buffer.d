@@ -1,0 +1,14 @@
+pp01_quadcopter_uav_hal\stream_buffer.o: Mid\source\stream_buffer.c
+pp01_quadcopter_uav_hal\stream_buffer.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+pp01_quadcopter_uav_hal\stream_buffer.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\string.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/FreeRTOS.h
+pp01_quadcopter_uav_hal\stream_buffer.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/FreeRTOSConfig.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/projdefs.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/portable.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/deprecated_definitions.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/portable/portmacro.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/mpu_wrappers.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/task.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/list.h
+pp01_quadcopter_uav_hal\stream_buffer.o: ./Mid/include/stream_buffer.h

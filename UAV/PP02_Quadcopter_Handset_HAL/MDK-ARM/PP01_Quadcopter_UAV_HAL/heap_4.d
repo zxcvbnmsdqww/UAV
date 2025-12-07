@@ -1,0 +1,14 @@
+pp01_quadcopter_uav_hal\heap_4.o: Mid\portable\heap_4.c
+pp01_quadcopter_uav_hal\heap_4.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdlib.h
+pp01_quadcopter_uav_hal\heap_4.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\string.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/include/FreeRTOS.h
+pp01_quadcopter_uav_hal\heap_4.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+pp01_quadcopter_uav_hal\heap_4.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/FreeRTOSConfig.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/include/projdefs.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/include/portable.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/include/deprecated_definitions.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/portable/portmacro.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/include/mpu_wrappers.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/include/task.h
+pp01_quadcopter_uav_hal\heap_4.o: ./Mid/include/list.h

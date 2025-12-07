@@ -1,0 +1,1630 @@
+Dependencies for Project 'PP01_Quadcopter_UAV_HAL', Target 'PP01_Quadcopter_UAV_HAL': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\arm5_compiler
+F (startup_stm32f103xb.s)(0x688C43DE)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 542" --pd "STM32F10X_MD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xb.lst --xref -o pp01_quadcopter_uav_hal\startup_stm32f103xb.o --depend pp01_quadcopter_uav_hal\startup_stm32f103xb.d)
+F (../Core/Src/main.c)(0x688C43DD)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\main.o --omf_browse pp01_quadcopter_uav_hal\main.crf --depend pp01_quadcopter_uav_hal\main.d)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (../Core/Inc/spi.h)(0x68764E9A)
+I (../Core/Inc/tim.h)(0x6874CA23)
+I (../Core/Inc/usart.h)(0x687399DC)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (./Com/Com_Debug.h)(0x68739F0A)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdarg.h)(0x681DD030)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (./Task/FreeRTOS_Task.h)(0x688C5AC1)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+I (./Inf/IP5305T/Inf_Power.h)(0x687BA1C1)
+I (./Inf/Motor/Inf_Motor.h)(0x6875C7D0)
+I (./Com/Com_Types.h)(0x688AF642)
+I (./Inf/LED/Inf_LED.h)(0x68760782)
+I (./Inf/2.4G/Inf_SI24R1.h)(0x687B82F7)
+I (./App/App_Comm_Rx_Data.h)(0x688C6769)
+I (./Com/Com_IMU.h)(0x688ADA8B)
+I (D:\STM32_keil\ARM\arm5_compiler\include\math.h)(0x681DD024)
+I (./App/App_Flight.h)(0x688C6364)
+I (./Inf/MPU6050/Inf_MPU6050.h)(0x6889DD23)
+I (./Com/Com_Fliter.h)(0x6889ECF7)
+I (./Com/Com_PID.h)(0x688C4406)
+I (.\Inf\VL53L1X\Inf_Fix_Height.h)(0x688C46F6)
+I (.\Inf\VL53L1X\vl53l1_platform.h)(0x688C5AC1)
+I (.\Inf\VL53L1X\vl53l1_types.h)(0x6867B0AA)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (.\Inf\VL53L1X\VL53L1X_api.h)(0x6867B0AA)
+I (.\Inf\VL53L1X\VL53L1X_calibration.h)(0x6867B0AA)
+F (../Core/Src/gpio.c)(0x688C43DB)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\gpio.o --omf_browse pp01_quadcopter_uav_hal\gpio.crf --depend pp01_quadcopter_uav_hal\gpio.d)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/i2c.c)(0x688C43DC)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\i2c.o --omf_browse pp01_quadcopter_uav_hal\i2c.crf --depend pp01_quadcopter_uav_hal\i2c.d)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/spi.c)(0x68764E9A)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\spi.o --omf_browse pp01_quadcopter_uav_hal\spi.crf --depend pp01_quadcopter_uav_hal\spi.d)
+I (../Core/Inc/spi.h)(0x68764E9A)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/tim.c)(0x6874CA23)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\tim.o --omf_browse pp01_quadcopter_uav_hal\tim.crf --depend pp01_quadcopter_uav_hal\tim.d)
+I (../Core/Inc/tim.h)(0x6874CA23)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/usart.c)(0x687399DC)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\usart.o --omf_browse pp01_quadcopter_uav_hal\usart.crf --depend pp01_quadcopter_uav_hal\usart.d)
+I (../Core/Inc/usart.h)(0x687399DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/stm32f1xx_it.c)(0x688C4443)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_it.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_it.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_it.d)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (../Core/Inc/stm32f1xx_it.h)(0x687399DC)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+F (../Core/Src/stm32f1xx_hal_msp.c)(0x687399DC)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_msp.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_msp.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_msp.d)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_gpio_ex.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_gpio_ex.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_gpio_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_i2c.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_i2c.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_i2c.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_rcc.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_rcc.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_rcc.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_rcc_ex.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_rcc_ex.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_rcc_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_gpio.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_gpio.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_gpio.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_dma.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_dma.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_dma.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_cortex.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_cortex.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_cortex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_pwr.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_pwr.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_pwr.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_flash.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_flash.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_flash.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_flash_ex.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_flash_ex.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_flash_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_exti.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_exti.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_exti.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_spi.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_spi.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_spi.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_tim.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_tim.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_tim.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_tim_ex.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_tim_ex.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_tim_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stm32f1xx_hal_uart.o --omf_browse pp01_quadcopter_uav_hal\stm32f1xx_hal_uart.crf --depend pp01_quadcopter_uav_hal\stm32f1xx_hal_uart.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/system_stm32f1xx.c)(0x669E6875)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\system_stm32f1xx.o --omf_browse pp01_quadcopter_uav_hal\system_stm32f1xx.crf --depend pp01_quadcopter_uav_hal\system_stm32f1xx.d)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (.\Com\Com_Debug.c)(0x68739F0A)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\com_debug.o --omf_browse pp01_quadcopter_uav_hal\com_debug.crf --depend pp01_quadcopter_uav_hal\com_debug.d)
+I (Com\Com_Debug.h)(0x68739F0A)
+I (../Core/Inc/usart.h)(0x687399DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdarg.h)(0x681DD030)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+F (.\Com\Com_Types.c)(0x6875BD58)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\com_types.o --omf_browse pp01_quadcopter_uav_hal\com_types.crf --depend pp01_quadcopter_uav_hal\com_types.d)
+I (Com\Com_Types.h)(0x688AF642)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (.\Com\Com_Fliter.c)(0x6889ECF9)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\com_fliter.o --omf_browse pp01_quadcopter_uav_hal\com_fliter.crf --depend pp01_quadcopter_uav_hal\com_fliter.d)
+I (Com\Com_Fliter.h)(0x6889ECF7)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+F (.\Com\Com_IMU.c)(0x688ADA8B)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\com_imu.o --omf_browse pp01_quadcopter_uav_hal\com_imu.crf --depend pp01_quadcopter_uav_hal\com_imu.d)
+I (Com\Com_IMU.h)(0x688ADA8B)
+I (Com\Com_Types.h)(0x688AF642)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (D:\STM32_keil\ARM\arm5_compiler\include\math.h)(0x681DD024)
+F (.\Com\Com_PID.c)(0x688AF8EA)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\com_pid.o --omf_browse pp01_quadcopter_uav_hal\com_pid.crf --depend pp01_quadcopter_uav_hal\com_pid.d)
+I (Com\Com_PID.h)(0x688C4406)
+I (Com\Com_Types.h)(0x688AF642)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (.\Mid\FreeRTOSConfig.h)(0x6873AD86)()
+F (.\Mid\include\atomic.h)(0x685F7A40)()
+F (.\Mid\include\croutine.h)(0x685F7A40)()
+F (.\Mid\include\deprecated_definitions.h)(0x685F7A40)()
+F (.\Mid\include\event_groups.h)(0x685F7A40)()
+F (.\Mid\include\FreeRTOS.h)(0x685F7A40)()
+F (.\Mid\include\list.h)(0x685F7A40)()
+F (.\Mid\include\message_buffer.h)(0x685F7A40)()
+F (.\Mid\include\mpu_prototypes.h)(0x685F7A40)()
+F (.\Mid\include\mpu_wrappers.h)(0x685F7A40)()
+F (.\Mid\include\portable.h)(0x685F7A40)()
+F (.\Mid\include\projdefs.h)(0x685F7A40)()
+F (.\Mid\include\queue.h)(0x685F7A40)()
+F (.\Mid\include\semphr.h)(0x685F7A40)()
+F (.\Mid\include\stack_macros.h)(0x685F7A40)()
+F (.\Mid\include\StackMacros.h)(0x685F7A40)()
+F (.\Mid\include\stream_buffer.h)(0x685F7A41)()
+F (.\Mid\include\task.h)(0x685F7A41)()
+F (.\Mid\include\timers.h)(0x685F7A41)()
+F (.\Mid\portable\heap_4.c)(0x685F7C83)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\heap_4.o --omf_browse pp01_quadcopter_uav_hal\heap_4.crf --depend pp01_quadcopter_uav_hal\heap_4.d)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+F (.\Mid\portable\port.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\port.o --omf_browse pp01_quadcopter_uav_hal\port.crf --depend pp01_quadcopter_uav_hal\port.d)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+F (.\Mid\source\croutine.c)(0x685F7882)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\croutine.o --omf_browse pp01_quadcopter_uav_hal\croutine.crf --depend pp01_quadcopter_uav_hal\croutine.d)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+I (.\Mid\include\croutine.h)(0x685F7A40)
+F (.\Mid\source\event_groups.c)(0x685F7883)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\event_groups.o --omf_browse pp01_quadcopter_uav_hal\event_groups.crf --depend pp01_quadcopter_uav_hal\event_groups.d)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+I (.\Mid\include\timers.h)(0x685F7A41)
+I (.\Mid\include\event_groups.h)(0x685F7A40)
+F (.\Mid\source\list.c)(0x685F7883)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\list.o --omf_browse pp01_quadcopter_uav_hal\list.crf --depend pp01_quadcopter_uav_hal\list.d)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\list.h)(0x685F7A40)
+F (.\Mid\source\queue.c)(0x685F7883)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\queue.o --omf_browse pp01_quadcopter_uav_hal\queue.crf --depend pp01_quadcopter_uav_hal\queue.d)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+I (.\Mid\include\queue.h)(0x685F7A40)
+F (.\Mid\source\stream_buffer.c)(0x685F7883)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\stream_buffer.o --omf_browse pp01_quadcopter_uav_hal\stream_buffer.crf --depend pp01_quadcopter_uav_hal\stream_buffer.d)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+I (.\Mid\include\stream_buffer.h)(0x685F7A41)
+F (.\Mid\source\tasks.c)(0x685F7884)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\tasks.o --omf_browse pp01_quadcopter_uav_hal\tasks.crf --depend pp01_quadcopter_uav_hal\tasks.d)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+I (.\Mid\include\timers.h)(0x685F7A41)
+I (.\Mid\include\stack_macros.h)(0x685F7A40)
+F (.\Mid\source\timers.c)(0x685F7884)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\timers.o --omf_browse pp01_quadcopter_uav_hal\timers.crf --depend pp01_quadcopter_uav_hal\timers.d)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (.\Mid\include\FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (.\Mid\FreeRTOSConfig.h)(0x6873AD86)
+I (.\Mid\include\projdefs.h)(0x685F7A40)
+I (.\Mid\include\portable.h)(0x685F7A40)
+I (.\Mid\include\deprecated_definitions.h)(0x685F7A40)
+I (.\Mid\portable\portmacro.h)(0x64020E50)
+I (.\Mid\include\mpu_wrappers.h)(0x685F7A40)
+I (.\Mid\include\task.h)(0x685F7A41)
+I (.\Mid\include\list.h)(0x685F7A40)
+I (.\Mid\include\queue.h)(0x685F7A40)
+I (.\Mid\include\timers.h)(0x685F7A41)
+F (.\Task\FreeRTOS_Task.c)(0x688C6769)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\freertos_task.o --omf_browse pp01_quadcopter_uav_hal\freertos_task.crf --depend pp01_quadcopter_uav_hal\freertos_task.d)
+I (Task\FreeRTOS_Task.h)(0x688C5AC1)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+I (./Com/Com_Debug.h)(0x68739F0A)
+I (../Core/Inc/usart.h)(0x687399DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdarg.h)(0x681DD030)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (./Inf/IP5305T/Inf_Power.h)(0x687BA1C1)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (./Inf/Motor/Inf_Motor.h)(0x6875C7D0)
+I (../Core/Inc/tim.h)(0x6874CA23)
+I (./Com/Com_Types.h)(0x688AF642)
+I (./Inf/LED/Inf_LED.h)(0x68760782)
+I (./Inf/2.4G/Inf_SI24R1.h)(0x687B82F7)
+I (../Core/Inc/spi.h)(0x68764E9A)
+I (./App/App_Comm_Rx_Data.h)(0x688C6769)
+I (./Com/Com_IMU.h)(0x688ADA8B)
+I (D:\STM32_keil\ARM\arm5_compiler\include\math.h)(0x681DD024)
+I (./App/App_Flight.h)(0x688C6364)
+I (./Inf/MPU6050/Inf_MPU6050.h)(0x6889DD23)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (./Com/Com_Fliter.h)(0x6889ECF7)
+I (./Com/Com_PID.h)(0x688C4406)
+I (.\Inf\VL53L1X\Inf_Fix_Height.h)(0x688C46F6)
+I (.\Inf\VL53L1X\vl53l1_platform.h)(0x688C5AC1)
+I (.\Inf\VL53L1X\vl53l1_types.h)(0x6867B0AA)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (.\Inf\VL53L1X\VL53L1X_api.h)(0x6867B0AA)
+I (.\Inf\VL53L1X\VL53L1X_calibration.h)(0x6867B0AA)
+F (.\Inf\IP5305T\Inf_Power.c)(0x687BA1BF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\inf_power.o --omf_browse pp01_quadcopter_uav_hal\inf_power.crf --depend pp01_quadcopter_uav_hal\inf_power.d)
+I (Inf\IP5305T\Inf_Power.h)(0x687BA1C1)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+F (.\Inf\Motor\Inf_Motor.c)(0x68884B6F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\inf_motor.o --omf_browse pp01_quadcopter_uav_hal\inf_motor.crf --depend pp01_quadcopter_uav_hal\inf_motor.d)
+I (Inf\Motor\Inf_Motor.h)(0x6875C7D0)
+I (../Core/Inc/tim.h)(0x6874CA23)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (./Com/Com_Types.h)(0x688AF642)
+I (../Core/Inc/gpio.h)(0x687399DB)
+F (.\Inf\LED\Inf_LED.c)(0x68760765)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\inf_led.o --omf_browse pp01_quadcopter_uav_hal\inf_led.crf --depend pp01_quadcopter_uav_hal\inf_led.d)
+I (Inf\LED\Inf_LED.h)(0x68760782)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (./Com/Com_Types.h)(0x688AF642)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+F (.\Inf\2.4G\Inf_SI24R1.c)(0x687862FB)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\inf_si24r1.o --omf_browse pp01_quadcopter_uav_hal\inf_si24r1.crf --depend pp01_quadcopter_uav_hal\inf_si24r1.d)
+I (Inf\2.4G\Inf_SI24R1.h)(0x687B82F7)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (../Core/Inc/spi.h)(0x68764E9A)
+I (./Com/Com_Types.h)(0x688AF642)
+I (./Com/Com_Debug.h)(0x68739F0A)
+I (../Core/Inc/usart.h)(0x687399DC)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdarg.h)(0x681DD030)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+F (.\Inf\MPU6050\Inf_MPU6050.c)(0x6889DEF5)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\inf_mpu6050.o --omf_browse pp01_quadcopter_uav_hal\inf_mpu6050.crf --depend pp01_quadcopter_uav_hal\inf_mpu6050.d)
+I (Inf\MPU6050\Inf_MPU6050.h)(0x6889DD23)
+I (./Com/Com_Types.h)(0x688AF642)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+F (.\Inf\VL53L1X\Inf_Fix_Height.c)(0x688C599F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\inf_fix_height.o --omf_browse pp01_quadcopter_uav_hal\inf_fix_height.crf --depend pp01_quadcopter_uav_hal\inf_fix_height.d)
+I (Inf\VL53L1X\Inf_Fix_Height.h)(0x688C46F6)
+I (Inf\VL53L1X\vl53l1_platform.h)(0x688C5AC1)
+I (Inf\VL53L1X\vl53l1_types.h)(0x6867B0AA)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (Inf\VL53L1X\VL53L1X_api.h)(0x6867B0AA)
+I (Inf\VL53L1X\VL53L1X_calibration.h)(0x6867B0AA)
+F (.\Inf\VL53L1X\vl53l1_platform.c)(0x688C57AB)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\vl53l1_platform.o --omf_browse pp01_quadcopter_uav_hal\vl53l1_platform.crf --depend pp01_quadcopter_uav_hal\vl53l1_platform.d)
+I (Inf\VL53L1X\vl53l1_platform.h)(0x688C5AC1)
+I (Inf\VL53L1X\vl53l1_types.h)(0x6867B0AA)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (D:\STM32_keil\ARM\arm5_compiler\include\time.h)(0x681DD03B)
+I (D:\STM32_keil\ARM\arm5_compiler\include\math.h)(0x681DD024)
+F (.\Inf\VL53L1X\VL53L1X_api.c)(0x6867B0AA)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\vl53l1x_api.o --omf_browse pp01_quadcopter_uav_hal\vl53l1x_api.crf --depend pp01_quadcopter_uav_hal\vl53l1x_api.d)
+I (Inf\VL53L1X\VL53L1X_api.h)(0x6867B0AA)
+I (Inf\VL53L1X\vl53l1_platform.h)(0x688C5AC1)
+I (Inf\VL53L1X\vl53l1_types.h)(0x6867B0AA)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (.\Inf\VL53L1X\VL53L1X_calibration.c)(0x6867B0AA)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\vl53l1x_calibration.o --omf_browse pp01_quadcopter_uav_hal\vl53l1x_calibration.crf --depend pp01_quadcopter_uav_hal\vl53l1x_calibration.d)
+I (Inf\VL53L1X\VL53L1X_api.h)(0x6867B0AA)
+I (Inf\VL53L1X\vl53l1_platform.h)(0x688C5AC1)
+I (Inf\VL53L1X\vl53l1_types.h)(0x6867B0AA)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdlib.h)(0x681DD034)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (Inf\VL53L1X\VL53L1X_calibration.h)(0x6867B0AA)
+F (.\App\App_Comm_Rx_Data.c)(0x688C6762)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\app_comm_rx_data.o --omf_browse pp01_quadcopter_uav_hal\app_comm_rx_data.crf --depend pp01_quadcopter_uav_hal\app_comm_rx_data.d)
+I (App\App_Comm_Rx_Data.h)(0x688C6769)
+I (./Inf/2.4G/Inf_SI24R1.h)(0x687B82F7)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (../Core/Inc/spi.h)(0x68764E9A)
+I (./Com/Com_Types.h)(0x688AF642)
+I (./Com/Com_Debug.h)(0x68739F0A)
+I (../Core/Inc/usart.h)(0x687399DC)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdio.h)(0x681DD033)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdarg.h)(0x681DD030)
+I (D:\STM32_keil\ARM\arm5_compiler\include\string.h)(0x681DD039)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+I (./Com/Com_IMU.h)(0x688ADA8B)
+I (D:\STM32_keil\ARM\arm5_compiler\include\math.h)(0x681DD024)
+F (.\App\App_Flight.c)(0x688C6767)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./Com -I ./Mid -I ./Mid/include -I ./Mid/portable -I ./Mid/source -I ./Task -I ./Inf/IP5305T -I ./Inf/Motor -I ./Inf/LED -I ./Inf/2.4G -I ./App -I ./Inf/MPU6050 -I .\Inf\VL53L1X-I.\RTE\_PP01_Quadcopter_UAV_HAL-ID:\STM32_keil\ARM\CMSIS\6.1.0\CMSIS\Core\Include-ID:\STM32_keil\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o pp01_quadcopter_uav_hal\app_flight.o --omf_browse pp01_quadcopter_uav_hal\app_flight.crf --depend pp01_quadcopter_uav_hal\app_flight.d)
+I (App\App_Flight.h)(0x688C6364)
+I (./Inf/Motor/Inf_Motor.h)(0x6875C7D0)
+I (../Core/Inc/tim.h)(0x6874CA23)
+I (../Core/Inc/main.h)(0x688C43DD)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6889B57B)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x68241293)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stdint.h)(0x681DD032)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x68241293)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x68241293)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (D:\STM32_keil\ARM\arm5_compiler\include\stddef.h)(0x681DD031)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (./Com/Com_Types.h)(0x688AF642)
+I (../Core/Inc/gpio.h)(0x687399DB)
+I (./Mid/include/FreeRTOS.h)(0x685F7A40)
+I (./Mid/FreeRTOSConfig.h)(0x6873AD86)
+I (./Mid/include/projdefs.h)(0x685F7A40)
+I (./Mid/include/portable.h)(0x685F7A40)
+I (./Mid/include/deprecated_definitions.h)(0x685F7A40)
+I (./Mid/portable/portmacro.h)(0x64020E50)
+I (./Mid/include/mpu_wrappers.h)(0x685F7A40)
+I (./Mid/include/task.h)(0x685F7A41)
+I (./Mid/include/list.h)(0x685F7A40)
+I (./Inf/MPU6050/Inf_MPU6050.h)(0x6889DD23)
+I (../Core/Inc/i2c.h)(0x688C43DC)
+I (./Com/Com_Fliter.h)(0x6889ECF7)
+I (./Com/Com_IMU.h)(0x688ADA8B)
+I (D:\STM32_keil\ARM\arm5_compiler\include\math.h)(0x681DD024)
+I (./Com/Com_PID.h)(0x688C4406)

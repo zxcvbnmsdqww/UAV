@@ -1,0 +1,15 @@
+pp01_quadcopter_uav_hal\queue.o: Mid\source\queue.c
+pp01_quadcopter_uav_hal\queue.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdlib.h
+pp01_quadcopter_uav_hal\queue.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\string.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/FreeRTOS.h
+pp01_quadcopter_uav_hal\queue.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+pp01_quadcopter_uav_hal\queue.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/FreeRTOSConfig.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/projdefs.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/portable.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/deprecated_definitions.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/portable/portmacro.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/mpu_wrappers.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/task.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/list.h
+pp01_quadcopter_uav_hal\queue.o: ./Mid/include/queue.h

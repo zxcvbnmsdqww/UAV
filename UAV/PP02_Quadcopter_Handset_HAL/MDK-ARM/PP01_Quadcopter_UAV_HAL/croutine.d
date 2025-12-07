@@ -1,0 +1,13 @@
+pp01_quadcopter_uav_hal\croutine.o: Mid\source\croutine.c
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/FreeRTOS.h
+pp01_quadcopter_uav_hal\croutine.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+pp01_quadcopter_uav_hal\croutine.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/FreeRTOSConfig.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/projdefs.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/portable.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/deprecated_definitions.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/portable/portmacro.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/mpu_wrappers.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/task.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/list.h
+pp01_quadcopter_uav_hal\croutine.o: ./Mid/include/croutine.h

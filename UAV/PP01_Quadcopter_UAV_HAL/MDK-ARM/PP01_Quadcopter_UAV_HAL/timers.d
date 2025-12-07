@@ -1,0 +1,15 @@
+pp01_quadcopter_uav_hal\timers.o: Mid\source\timers.c
+pp01_quadcopter_uav_hal\timers.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdlib.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/FreeRTOS.h
+pp01_quadcopter_uav_hal\timers.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+pp01_quadcopter_uav_hal\timers.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/FreeRTOSConfig.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/projdefs.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/portable.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/deprecated_definitions.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/portable/portmacro.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/mpu_wrappers.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/task.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/list.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/queue.h
+pp01_quadcopter_uav_hal\timers.o: ./Mid/include/timers.h

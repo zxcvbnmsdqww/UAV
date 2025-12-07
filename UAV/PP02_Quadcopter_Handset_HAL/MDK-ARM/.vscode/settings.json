@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "com_types.h": "c",
+        "freertos_task.h": "c",
+        "inf_key.h": "c",
+        "app_process_key_data.h": "c",
+        "inf_joystick.h": "c",
+        "app_process_joystick_data.h": "c",
+        "freertos.h": "c",
+        "app_comm_data.h": "c",
+        "inf_si24r1.h": "c",
+        "inf_oled.h": "c",
+        "inf_font.h": "c",
+        "app_display.h": "c"
+    }
+}

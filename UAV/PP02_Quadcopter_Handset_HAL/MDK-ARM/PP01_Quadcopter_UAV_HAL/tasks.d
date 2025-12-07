@@ -1,0 +1,16 @@
+pp01_quadcopter_uav_hal\tasks.o: Mid\source\tasks.c
+pp01_quadcopter_uav_hal\tasks.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdlib.h
+pp01_quadcopter_uav_hal\tasks.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\string.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/FreeRTOS.h
+pp01_quadcopter_uav_hal\tasks.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+pp01_quadcopter_uav_hal\tasks.o: D:\STM32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/FreeRTOSConfig.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/projdefs.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/portable.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/deprecated_definitions.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/portable/portmacro.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/mpu_wrappers.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/task.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/list.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/timers.h
+pp01_quadcopter_uav_hal\tasks.o: ./Mid/include/stack_macros.h
